@@ -32,11 +32,11 @@
 
 <!--START_SECTION:duolingoStats-->
 
-🔥 **150-day streak** · ⭐ **27,478 XP**
+🔥 **151-day streak** · ⭐ **27,695 XP**
 
 | Language | XP |
 |---|---|
-| 🇬🇧 English | 17,784 |
-| 🇩🇪 German | 8,749 |
+| 🇩🇪 German | 8,873 |
+| 🇬🇧 English | 17,877 |
 
 <!--END_SECTION:duolingoStats-->
